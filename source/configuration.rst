@@ -311,7 +311,7 @@ Basic Auth Settings
     AUTH_PROVIDER = 'basic'
     BASIC_AUTH_REALM = 'Monitoring'
     SIGNUP_ENABLED = True
-    ALLOWED_EMAIL_DOMAINS = ['alerta.io', 'alerta.dev']
+    ALLOWED_EMAIL_DOMAINS = ['alerta.io', 'example.com']
 
 .. index:: BASIC_AUTH_REALM, SIGNUP_ENABLED, ALLOWED_EMAIL_DOMAINS
 
@@ -468,8 +468,8 @@ Azure Active Directory Auth Settings
     AZURE_TENANT = 'common'
     OAUTH2_CLIENT_ID = 'd8de5642-52e5-480e-abab-9db88e9e341f'
     OAUTH2_CLIENT_SECRET = 'a7Xx6eV~-4XUjycF.-9Lxw53N46G.L_raO'
-    ALLOWED_EMAIL_DOMAINS = 'alerta.dev'
-    ADMIN_USERS = 'admin@alerta.dev'
+    ALLOWED_EMAIL_DOMAINS = 'example.com'
+    ADMIN_USERS = 'admin@example.com'
 
 .. index:: AZURE_TENANT
 
