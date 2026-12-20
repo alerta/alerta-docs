@@ -78,7 +78,7 @@ shown below that.
         "mediumDate": "medium", 
         "shortTime": "shortTime"
       }, 
-      "endpoint": "https://api.alerta.dev", 
+      "endpoint": "https://api.example.com", 
       "github_url": null, 
       "gitlab_url": "https://gitlab.com", 
       "keycloak_realm": null, 
