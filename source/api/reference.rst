@@ -703,8 +703,27 @@ Parameters
 +-----------------+----------+----------------------------------------------+
 | Name            | Type     | Description                                  |
 +=================+==========+==============================================+
-| ``<attr>``      | string   |                                              |
+| ``<attr>``      | string   | any alert attribute. eg. ``service=Web``     |
 +-----------------+----------+----------------------------------------------+
+| ``q``           | string   | query string :ref:`query syntax <api query>` |
++-----------------+----------+----------------------------------------------+
+| ``from-date``   | datetime | history ``updateTime`` > ``from-date``       |
++-----------------+----------+----------------------------------------------+
+| ``to-date``     | datetime | history ``updateTime`` <= ``to-date``        |
++-----------------+----------+----------------------------------------------+
+| ``page``        | integer  | number between 1 and total pages (default: 1)|
++-----------------+----------+----------------------------------------------+
+| ``page-size``   | integer  | default: 50 (set ``DEFAULT_PAGE_SIZE``)      |
++-----------------+----------+----------------------------------------------+
+
+History entries are returned newest first. The response gives the
+``total`` number of matching entries and ``page``, ``pageSize``,
+``pages`` and ``more`` for paging through them.
+
+.. versionchanged:: 9.3
+   ``from-date`` and ``to-date`` select history entries by their
+   ``updateTime``. Before 9.3 they filtered alerts by ``lastReceiveTime``,
+   and ``total`` was the number of entries on the page.
 
 Example Request
 +++++++++++++++
@@ -785,6 +804,10 @@ Example Response
           "updateTime": "2018-01-27T21:04:42.412Z"
         }
       ],
+      "more": false,
+      "page": 1,
+      "pageSize": 50,
+      "pages": 1,
       "status": "ok",
       "total": 2
     }
