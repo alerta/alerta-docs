@@ -85,6 +85,7 @@ The required API key is ``demo-key``.
 
    plugins
    integrations
+   mcp
    webhooks
    customer-views
    federated

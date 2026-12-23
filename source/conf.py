@@ -9,8 +9,8 @@
 project = 'Alerta'
 copyright = '2015-2026, Nick Satterly. Creative Commons Attribution-ShareAlike 3.0 License'
 author = 'Nick Satterly'
-version = '9.1.0'
-release = '9.1'
+version = '9.2.0'
+release = '9.2'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration

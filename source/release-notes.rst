@@ -16,6 +16,56 @@ Roadmap
 Release History
 +++++++++++++++
 
+.. _release_9_2:
+
+Release 9.2.0 (20-12-2026)
+--------------------------
+
+* :ref:`MCP server <mcp>` (``alerta-mcp``) for LLMs and MCP clients, read-only
+  by default
+* Reject empty passwords. Accounts that have an empty password need an admin
+  to set one before they can log in
+* Includes the fixes in 9.1.3 and 9.1.4
+
+Release 9.1.4 (20-12-2026)
+--------------------------
+
+* Security: users can no longer change their own e-mail to an ``ADMIN_USERS``
+  address (`GHSA-cm2h-6c2x-x5p3 <https://github.com/alerta/alerta/security/advisories/GHSA-cm2h-6c2x-x5p3>`__)
+
+Release 9.1.3 (20-12-2026)
+--------------------------
+
+* Return every tag from ``/alerts/tags``
+* MongoDB: close the request's own client, not the shared one
+* No double slash in absolute URLs when the base URL ends in a slash
+* Postgres: enable autocommit to remove idle-in-transaction on the ingest path
+
+Release 9.1.2 (20-12-2026)
+--------------------------
+
+* **Breaking change:** password reset and e-mail verification links are built
+  from the new ``DASHBOARD_URL`` setting, never from request headers. Set
+  ``DASHBOARD_URL`` to the URL of the web UI when upgrading, or the server
+  refuses to send these e-mails
+* Security: keep request parameters out of Postgres SQL text and MongoDB search
+  filters (`GHSA-475x-jwr5-pv97 <https://github.com/alerta/alerta/security/advisories/GHSA-475x-jwr5-pv97>`__)
+* Security: enforce customer views on heartbeats, blackouts, notes, bulk
+  endpoints, oEmbed and the Grafana webhook (`GHSA-3j6p-82h2-7v87 <https://github.com/alerta/alerta/security/advisories/GHSA-3j6p-82h2-7v87>`__)
+* Security: only admins may change an API key's user (`GHSA-p386-v34x-pg9w <https://github.com/alerta/alerta/security/advisories/GHSA-p386-v34x-pg9w>`__)
+* Security: build e-mailed links from ``DASHBOARD_URL``, not the ``Referer``
+  header (`GHSA-359x-2985-9wrq <https://github.com/alerta/alerta/security/advisories/GHSA-359x-2985-9wrq>`__)
+* MongoDB bulk tag, untag and delete update every matching alert
+* Return 501 for bulk actions when Celery is not installed
+* Fail sign-up and user creation when the user is not saved
+
+Release 9.1.1 (20-12-2026)
+--------------------------
+
+* Security: enforce route scopes for anonymous read-only access (`GHSA-6mmw-cxmg-7xx3 <https://github.com/alerta/alerta/security/advisories/GHSA-6mmw-cxmg-7xx3>`__)
+* Security: stop trusting App Engine cron headers (`GHSA-pvpr-jxjh-r626 <https://github.com/alerta/alerta/security/advisories/GHSA-pvpr-jxjh-r626>`__)
+* Plugin compatibility check uses signature inspection
+
 .. _release_9_1:
 
 Release 9.1.0 (28-03-2026)

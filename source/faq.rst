@@ -127,16 +127,15 @@ they discussion PyMongo in relation to forking_ and mod_wsgi_ site.
 .. _forking: https://api.mongodb.com/python/current/faq.html#is-pymongo-fork-safe
 .. _mod_wsgi: http://api.mongodb.com/python/current/examples/mod_wsgi.html
 
-Does Alerta support Python 2.7 or Python 3?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Which versions of Python does Alerta support?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Alerta :ref:`Release 9.2 <release_9_2>` requires Python 3.9 or later and is
+tested on Python 3.11 and 3.12. Python 3.9 and 3.10 have reached End-of-Life_,
+so use Python 3.11 or later.
 
 Alerta :ref:`Release 5.2 <release_5_2>` is the `last version`_ to support
-Python 2.7 and from 31 August, 2018 it will only receive crtical bug fixes
-and security patches.
-
-Alerta :ref:`Release 6 <release_6_0>` supports Python 3.5+ and is recommended
-for new production environments and existing installations should be switched
-to Python 3 well before 1 January, 2020 when Python 2.7 becomes End-of-Life_.
+Python 2.7.
 
 .. _last version: https://github.com/alerta/alerta/issues/480
 .. _created: https://github.com/alerta/nagios3-alerta
@@ -145,4 +144,4 @@ to Python 3 well before 1 January, 2020 when Python 2.7 becomes End-of-Life_.
 .. _integrations: https://github.com/alerta/alerta-contrib/tree/master/integrations
 .. _popular: https://github.com/alerta/alerta/issues/74
 .. _demand: https://github.com/alerta/alerta/issues/75
-.. _End-of-Life: https://pythonclock.org/
+.. _End-of-Life: https://devguide.python.org/versions/
