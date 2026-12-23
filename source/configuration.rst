@@ -40,9 +40,10 @@ General Settings
     DEBUG = True
     SECRET_KEY = 'changeme'
     BASE_URL = '/api'
+    DASHBOARD_URL = 'https://alerta.example.com'
     USE_PROXYFIX = False
 
-.. index:: DEBUG, SECRET_KEY, BASE_URL, USE_PROXYFIX
+.. index:: DEBUG, SECRET_KEY, BASE_URL, DASHBOARD_URL, USE_PROXYFIX
 
 ``DEBUG``
     debug mode for increased logging (default is ``False``)
@@ -50,6 +51,10 @@ General Settings
     a unique, randomly generated sequence of ASCII characters.
 ``BASE_URL``
     if API served on a path or behind a proxy use it to fix relative links (no default)
+``DASHBOARD_URL``
+    URL of the web UI, used to build the links in e-mail verification and
+    password reset e-mails. If it is not set, the server refuses to send
+    those e-mails (no default)
 ``USE_PROXYFIX``
     if API served behind SSL terminating proxy (default is ``False``)
 
@@ -844,11 +849,15 @@ If email verification is enabled then emails are sent to users when they
 sign up via BasicAuth. They must click on the provided link to verify their
 email address before they can login.
 
+The links in verification and password reset e-mails are built from
+``DASHBOARD_URL``, which must be set to the URL of the web UI.
+
 **Example**
 
 .. code:: python
 
     EMAIL_VERIFICATION = True
+    DASHBOARD_URL = 'https://alerta.example.com'
     SMTP_HOST = 'smtp.example.com'
     MAIL_FROM = 'noreply@alerta.io'
 

@@ -239,15 +239,15 @@ The following settings in ``alertad.conf`` control customer views:
 +---------------------+----------+-----------+---------------------------------------------+
 | Setting             | Type     | Default   | Description                                 |
 +=====================+==========+===========+=============================================+
-| ``AUTH_REQUIRED``   | boolean  | ``False`` | Must be ``True`` for customer views to work  |
+| ``AUTH_REQUIRED``   | boolean  | ``False`` | Must be ``True`` for customer views to work |
 +---------------------+----------+-----------+---------------------------------------------+
-| ``CUSTOMER_VIEWS``  | boolean  | ``False`` | Enable customer-based alert partitioning     |
+| ``CUSTOMER_VIEWS``  | boolean  | ``False`` | Enable customer-based alert partitioning    |
 +---------------------+----------+-----------+---------------------------------------------+
-| ``ADMIN_USERS``     | list     | ``[]``    | List of user logins (emails) with full       |
-|                     |          |           | admin access across all customers            |
+| ``ADMIN_USERS``     | list     | ``[]``    | List of user logins (emails) with full      |
+|                     |          |           | admin access across all customers           |
 +---------------------+----------+-----------+---------------------------------------------+
-| ``ADMIN_ROLES``     | list     | ``['admin | Roles that grant admin privileges           |
-|                     |          | ']``      |                                              |
+| ``ADMIN_ROLES``     | list     |           | Roles that grant admin privileges           |
+|                     |          |           | (default ``['admin']``)                     |
 +---------------------+----------+-----------+---------------------------------------------+
 
 Related scopes:
