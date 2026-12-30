@@ -112,10 +112,12 @@ Some third-party monitoring tools have built-in support for Alerta. They are:
 * elastalert_ - alerting on anomalies, spikes, or other patterns of interest from data in Elasticsearch
 * netdata_ - a system for distributed real-time performance and health monitoring
 * `Tick Stack`_ - designed to handle metrics and events using Telegraf, InfluxDB, Chronograf, and Kapacitor
+* CTFreak_ - a self-hosted IT task scheduler for Bash/PowerShell scripts, SQL queries and Ansible playbooks
 
 .. _elastalert: https://elastalert.readthedocs.io/en/latest/ruletypes.html#alerta
 .. _netdata: https://github.com/firehol/netdata/wiki/Alerta-monitoring-system
 .. _Tick Stack: https://docs.influxdata.com/kapacitor/v1.5/event_handlers/alerta/
+.. _CTFreak: https://ctfreak.com/docs/projects/notifiers#alerta
 
 .. _bidirection integ:
 
